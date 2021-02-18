@@ -1,7 +1,7 @@
 Where to buy 
 
  Board Name | Part # 
-  ------------   | ----------------------------
+  :------------   | :----------------------------
  iCOMOX with PoE Connectivity	   | [SRT-ICOMOX-POE-SEC](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables) 
  SRT iCOMOX PoE SEC AI		   | [SRT-ICOMOX-POE-SEC-AI](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
  iCOMOX with NB-IoT Connectivity   | [SRT-ICOMOX-NBIOT-SEC](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
