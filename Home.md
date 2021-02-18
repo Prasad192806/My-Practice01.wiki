@@ -23,7 +23,7 @@ See [product brief](https://github.com/Prasad192806/My-Practice01/blob/main/New%
 
 Click on the link the corresponds to your product.
 
-* iCOMOX SmartMesh IP
+* [iCOMOX SmartMesh IP](https://github.com/Prasad192806/My-Practice01/wiki/iCOMOX-SmartMesh-IP)
 * iCOMOX NB-IoT
 * iCOMOX PoE
 * SRT iCOMOX PoE SEC AI
