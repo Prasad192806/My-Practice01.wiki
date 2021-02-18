@@ -10,6 +10,7 @@ Details of the product are below.
 
 ![](https://github.com/Prasad192806/My-Practice01/blob/main/Vital%20Signs%20Monitoring%20Patch.webp)
 
+
 ### Featured Products
 
 [ADuCM4050](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables): Ultra-low-power ARM® Cortex®-M4F MCU with integrated power management
