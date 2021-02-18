@@ -29,3 +29,15 @@ See [product brief](https://github.com/Prasad192806/My-Practice01/blob/main/New%
 [Infineon IM69D130](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables): High-performance MEMS microphone
 
 ![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/Image1.jpg)
+
+### Reference documentation
+
+* [BOM](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
+
+* Schematics - Please contact Arrow
+* [User Manual](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
+* [Datasheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
+
+### Next Steps
+
+[Quick Start](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
