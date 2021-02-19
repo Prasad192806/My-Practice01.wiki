@@ -14,7 +14,7 @@ The iCOMOX SmartMesh IP kit (Figure below) comprises the following four componen
 
 * The iCOMOX Monitor SW (4) – Installed and run on a PC, provides a Graphical User Interface (GUI) for communicating with the iCOMOX.
 
-![](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg)
+<p align="center"><img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/download.jpg" width="400" height="200" /></p>
 
 ### Block Diagram
 
@@ -33,7 +33,7 @@ See [product brief](https://github.com/Prasad192806/My-Practice01/blob/main/New%
    [Bosch BMM150](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables): 3-axis magnetic field sensor  
    [Infineon IM69D130](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables): High-performance MEMS microphone
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/Image1.jpg" width="250" height="250" align="center" />
+<p align="center"><img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/Image1.jpg" width="500" height="500" /></p>
 
 ### Reference documentation
 
