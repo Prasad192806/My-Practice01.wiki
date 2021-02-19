@@ -21,7 +21,7 @@ The iCOMOX SmartMesh IP kit (Figure below) comprises the following four componen
 ![](https://github.com/Prasad192806/My-Practice01/blob/main/Vital%20Signs%20Monitoring%20Patch.webp)
 
 ### Further Details
-See product brief for a summary of product features and benefits.
+See [product brief](https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/The%20Monk%20Who%20Sold%20His%20Ferrari%20(%20PDFDrive.com%20).pdf) for a summary of product features and benefits.
 
 ### Featured Products
 [ADuCM4050](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables): Ultra-low-power ARM® Cortex®-M4F MCU with integrated power management
