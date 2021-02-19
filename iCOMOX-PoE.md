@@ -25,8 +25,7 @@ Details of the product are below.
 
 ### Reference documentation
 
-* [BOM](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
-
+* [BOM](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)  
 * Schematics - Please contact Arrow
 * [User Manual](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
 * [Datasheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
