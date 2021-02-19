@@ -27,7 +27,8 @@ See [product brief](https://github.com/Prasad192806/My-Practice01/blob/main/New%
 
    [Infineon IM69D130](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables): High-performance MEMS microphone
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/Image1.jpg" width="50" height="60" align:"right"/>
+<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/Image1.jpg" width="250" height="250" align="center" />  
+
 
 ### Reference documentation
 
