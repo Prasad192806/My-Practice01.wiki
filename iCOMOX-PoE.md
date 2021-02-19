@@ -21,7 +21,7 @@ Details of the product are below.
    [Bosch BMM150](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables): 3-axis magnetic field sensor  
    [Infineon IM69D130](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables): High-performance MEMS microphone
 
-<img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/Image1.jpg" width="250" height="250" align="center" />
+<p align="center"><img src="https://github.com/Prasad192806/My-Practice01/blob/main/New%20folder/Image1.jpg" width="500" height="500" /></p>
 
 ### Reference documentation
 
